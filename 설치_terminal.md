@@ -1,7 +1,9 @@
 
+#Oh-my-zsh
+https://ohmyz.sh/
 
 #HomeBrew
 https://brew.sh/index_ko
 
-#Oh-my-zsh
-https://ohmyz.sh/
+#HomeBrew--  git nodejs mongodb docker
+
