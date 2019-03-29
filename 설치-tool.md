@@ -4,7 +4,8 @@
 - Xcode
 
 
-
+#Chrome
+https://www.google.co.kr/chrome/?brand=CHBD&gclid=Cj0KCQjwhPfkBRD0ARIsAAcYycE0CAFsQs80TvcfLRNY7tZFkB-t2Q4HJoHoAURtl_vCv_jqQzLReKYaAsUgEALw_wcB&gclsrc=aw.ds
 
 #sublimetext
 https://www.sublimetext.com/
