@@ -13,9 +13,6 @@ https://www.sublimetext.com/
 #intelliJ
 https://www.jetbrains.com/idea/?fromMenu
 
-#Oh-my-zsh
-https://ohmyz.sh/
-
 #iTerm
 https://www.iterm2.com/
 
